@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo de Películas - MovieWorld</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:#0f0f10; color:#fff; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    .navbar { background: linear-gradient(90deg,#d32f2f,#8b0000); }
+    h2 { margin:40px 0 20px; border-left:6px solid #d32f2f; padding-left:12px; }
+    .card { border:none; border-radius:14px; overflow:hidden; background:#121214; }
+    .card img { height:320px; object-fit:cover; width:100%; display:block; }
+    .movie-card { cursor:pointer; transition: transform .22s ease, box-shadow .22s ease; }
+    .movie-card:hover { transform: translateY(-6px) scale(1.02); box-shadow:0 10px 30px rgba(0,0,0,0.6); }
+    .card-body { padding:.8rem; }
+    .card-title { font-size:1rem; margin:0; color:#fff; }
+    .genre-row { margin-bottom:18px; }
+    footer { background:#0b0b0b; color:#bbb; padding:24px 0; margin-top:32px; text-align:center; }
+    @media (max-width:767px){ .card img{height:220px} }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🎬 JADY</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#accion">Acción</a></li>
+          <li class="nav-item"><a class="nav-link" href="#comedia">Comedia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#drama">Drama</a></li>
+          <li class="nav-item"><a class="nav-link" href="#terror">Terror</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ciencia">Ciencia Ficción</a></li>
+          <li class="nav-item"><a class="nav-link" href="#romance">Romance</a></li>
+          <li class="nav-item"><a class="nav-link" href="#animacion">Animación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aventura">Aventura</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-4">
+
+   
+    <h2 id="accion">Acción</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="John Wick"
+             data-bs-description="Un exasesino a sueldo busca venganza tras la pérdida de lo que más amaba. Acción estilizada y coreografías intensas."
+             data-bs-img="https://tse2.mm.bing.net/th/id/OIP.ZcjNf3WORIdFE5NCTcb_AwHaK-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.ZcjNf3WORIdFE5NCTcb_AwHaK-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="John Wick poster">
+          <div class="card-body"><h5 class="card-title">John Wick</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Mad Max: Fury Road"
+             data-bs-description="Carreras, persecuciones y supervivencia en un mundo postapocalíptico; ritmo implacable y estética visual potente."
+             data-bs-img="https://th.bing.com/th/id/R.3d2ab64dda896c0916c57d376b977677?rik=MGAqLJklEpeLlg&riu=http%3a%2f%2fes.best-wallpaper.net%2fwallpaper%2f1920x1200%2f1507%2fMad-Max-Fury-Road-2015-movie_1920x1200.jpg&ehk=WTRZxWVxEbfbrQDKG2xhHlSKj3Uh7GhX5hauczEQ3bg%3d&risl=&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.3d2ab64dda896c0916c57d376b977677?rik=MGAqLJklEpeLlg&riu=http%3a%2f%2fes.best-wallpaper.net%2fwallpaper%2f1920x1200%2f1507%2fMad-Max-Fury-Road-2015-movie_1920x1200.jpg&ehk=WTRZxWVxEbfbrQDKG2xhHlSKj3Uh7GhX5hauczEQ3bg%3d&risl=&pid=ImgRaw&r=0" alt="Mad Max Fury Road poster">
+          <div class="card-body"><h5 class="card-title">Mad Max: Fury Road</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Gladiador"
+             data-bs-description="Un exgeneral romano convertido en gladiador busca justicia y venganza en la arena del Coliseo."
+             data-bs-img="https://th.bing.com/th/id/R.1fcbf44fbc60903629d736df23e83c27?rik=SlMn8oO5yGNo4g&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.1fcbf44fbc60903629d736df23e83c27?rik=SlMn8oO5yGNo4g&pid=ImgRaw&r=0" alt="Gladiator poster">
+          <div class="card-body"><h5 class="card-title">Gladiador</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Duro de Matar"
+             data-bs-description="Un policía de Nueva York lucha contra terroristas en un rascacielos: acción claustrofóbica y humor ácido."
+             data-bs-img="https://tse3.mm.bing.net/th/id/OIP.5E1tCook2y_y7HHq79ldCgHaKb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.5E1tCook2y_y7HHq79ldCgHaKb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Die Hard poster">
+          <div class="card-body"><h5 class="card-title">Duro de Matar</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Los Vengadores"
+             data-bs-description="Héroes de distintos orígenes se unen para salvar el planeta ante una amenaza alienígena."
+             data-bs-img="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SL1500_.jpg">
+          <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SL1500_.jpg" alt="Avengers poster">
+          <div class="card-body"><h5 class="card-title">Los Vengadores</h5></div>
+        </div>
+      </div>
+    </div>
+
+   
+    <h2 id="comedia">Comedia</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Superbad"
+             data-bs-description="Dos amigos intentan disfrutar de su último año de instituto con un plan que no sale como esperan. Comedia juvenil y momentos inolvidables."
+             data-bs-img="https://p4.wallpaperbetter.com/wallpaper/895/781/137/movie-superbad-wallpaper-preview.jpg">
+          <img src="https://p4.wallpaperbetter.com/wallpaper/895/781/137/movie-superbad-wallpaper-preview.jpg" alt="Superbad poster">
+          <div class="card-body"><h5 class="card-title">Superbad</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="La Máscara"
+             data-bs-description="Un hombre timorato descubre una máscara que lo convierte en un ser magnético y delirante; comedia física y ritmo loco."
+             data-bs-img="https://tse1.mm.bing.net/th/id/OIP.GxhuVtVtK-2wI1GZfaJv9gHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.GxhuVtVtK-2wI1GZfaJv9gHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="The Mask poster">
+          <div class="card-body"><h5 class="card-title">La Máscara</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Scary Movie"
+             data-bs-description="Parodia de las películas de terror que mezcla referencias y gags absurdos para reír sin pausa."
+             data-bs-img="https://th.bing.com/th/id/R.bd115cba43eae0fecc8ed4523b303e0e?rik=DpL%2bcNfqo0f78A&riu=http%3a%2f%2fpmd205465tn-a.akamaihd.net%2fMiramax%2f136%2f527%2fthumbnail_poster_color-ScaryMovie_V2_Approved.jpg&ehk=MFlpM0hmt8O%2fkN5jwYtqmR1lTa97Q8hupEtzTkxNrBk%3d&risl=&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.bd115cba43eae0fecc8ed4523b303e0e?rik=DpL%2bcNfqo0f78A&riu=http%3a%2f%2fpmd205465tn-a.akamaihd.net%2fMiramax%2f136%2f527%2fthumbnail_poster_color-ScaryMovie_V2_Approved.jpg&ehk=MFlpM0hmt8O%2fkN5jwYtqmR1lTa97Q8hupEtzTkxNrBk%3d&risl=&pid=ImgRaw&r=0" alt="Scary Movie poster">
+          <div class="card-body"><h5 class="card-title">Scary Movie</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Loco por Mary"
+             data-bs-description="Comedia romántica con situaciones ridículas y un humor directo sobre el amor y la inseguridad."
+             data-bs-img="https://th.bing.com/th/id/R.a8f60b391344562507991f7d366c876b?rik=QxqjGDygbxKd7Q&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.a8f60b391344562507991f7d366c876b?rik=QxqjGDygbxKd7Q&pid=ImgRaw&r=0" alt="There's Something About Mary poster">
+          <div class="card-body"><h5 class="card-title">Loco por Mary</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Ted"
+             data-bs-description="Una comedia irreverente sobre la amistad entre un hombre y su osito de peluche viviente con malas pulgas."
+             data-bs-img="https://wallpaper.forfun.com/fetch/12/1288ad1a9585c29bae9963a1c54fde42.jpeg">
+          <img src="https://wallpaper.forfun.com/fetch/12/1288ad1a9585c29bae9963a1c54fde42.jpeg" alt="Ted poster">
+          <div class="card-body"><h5 class="card-title">Ted</h5></div>
+        </div>
+      </div>
+    </div>
+
+
+    <h2 id="drama">Drama</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="El Padrino"
+             data-bs-description="La saga íntima y brutal de la familia Corleone: poder, traición y legado criminal."
+             data-bs-img="https://tse2.mm.bing.net/th/id/OIP.heLr_tx0YdVU_eMIJulDbAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.heLr_tx0YdVU_eMIJulDbAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="The Godfather poster">
+          <div class="card-body"><h5 class="card-title">El Padrino</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Cadena Perpetua"
+             data-bs-description="La amistad y la esperanza en medio de la cárcel: una historia sobre la redención humana."
+             data-bs-img="https://tse3.mm.bing.net/th/id/OIP.E-v71OrZM482B-WAaWUuugHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.E-v71OrZM482B-WAaWUuugHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Shawshank poster">
+          <div class="card-body"><h5 class="card-title">Cadena Perpetua</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Forrest Gump"
+             data-bs-description="A través de los ojos inocentes de Forrest, un recorrido por momentos decisivos del siglo XX."
+             data-bs-img="https://p4.wallpaperbetter.com/wallpaper/279/845/144/movie-forrest-gump-wallpaper-preview.jpg">
+          <img src="https://p4.wallpaperbetter.com/wallpaper/279/845/144/movie-forrest-gump-wallpaper-preview.jpg" alt="Forrest Gump poster">
+          <div class="card-body"><h5 class="card-title">Forrest Gump</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="La Lista de Schindler"
+             data-bs-description="El compromiso de un hombre para salvar vidas durante uno de los episodios más oscuros de la historia."
+             data-bs-img="https://th.bing.com/th/id/R.6af315ad1d83297a63c55f05d72cdd7a?rik=1%2b1cw03hNlGcmA&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.6af315ad1d83297a63c55f05d72cdd7a?rik=1%2b1cw03hNlGcmA&pid=ImgRaw&r=0" alt="Schindler's List poster">
+          <div class="card-body"><h5 class="card-title">La Lista de Schindler</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="El Pianista"
+             data-bs-description="La supervivencia y el arte en tiempos de guerra; testimonio poderoso de resistencia humana."
+             data-bs-img="https://tse2.mm.bing.net/th/id/OIP.oYUiaS6EJ60vSjHiEnDniwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.oYUiaS6EJ60vSjHiEnDniwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="The Pianist poster">
+          <div class="card-body"><h5 class="card-title">El Pianista</h5></div>
+        </div>
+      </div>
+    </div>
+
+   
+    <h2 id="terror">Terror</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="El Conjuro"
+             data-bs-description="Investigadores paranormales ayudan a una familia aterrorizada por una presencia oscura en su casa."
+             data-bs-img="https://tse1.mm.bing.net/th/id/OIP.3ntVDk2I_6XZsuv9K4bfpwHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.3ntVDk2I_6XZsuv9K4bfpwHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="The Conjuring poster">
+          <div class="card-body"><h5 class="card-title">El Conjuro</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="It"
+             data-bs-description="Un payaso aterrador que se alimenta del miedo atormenta a un pequeño pueblo; mezcla de terror y coming-of-age."
+             data-bs-img="https://www.forum.com.gt/files/2022/Junio/197841.jpg">
+          <img src="https://www.forum.com.gt/files/2022/Junio/197841.jpg" alt="It poster">
+          <div class="card-body"><h5 class="card-title">It</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="El Exorcista"
+             data-bs-description="Un clásico del terror: la posesión de una niña y el confrontamiento entre fe y fuerzas oscuras."
+             data-bs-img="https://wallpapers.com/images/hd/the-exorcist-film-poster-f69rptkyultqrtnr.jpg">
+          <img src="https://wallpapers.com/images/hd/the-exorcist-film-poster-f69rptkyultqrtnr.jpg" alt="The Exorcist poster">
+          <div class="card-body"><h5 class="card-title">El Exorcista</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Pesadilla en Elm Street"
+             data-bs-description="Un asesino aparece en los sueños y convierte el sueño en muerte; terror icónico de los 80."
+             data-bs-img="https://tse3.mm.bing.net/th/id/OIP._2XXV6FYGjTl3Dpwkh8c3wHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse3.mm.bing.net/th/id/OIP._2XXV6FYGjTl3Dpwkh8c3wHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Nightmare on Elm Street poster">
+          <div class="card-body"><h5 class="card-title">Pesadilla en Elm Street</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Halloween"
+             data-bs-description="Michael Myers regresa para sembrar terror en la noche de Halloween; tensión y sustos clásicos."
+             data-bs-img="https://th.bing.com/th/id/R.4ab32cdddce58515c78e34096aa21ec5?rik=Nrof%2b%2fKH4q9X4g&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.4ab32cdddce58515c78e34096aa21ec5?rik=Nrof%2b%2fKH4q9X4g&pid=ImgRaw&r=0" alt="Halloween poster">
+          <div class="card-body"><h5 class="card-title">Halloween</h5></div>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 id="ciencia">Ciencia Ficción</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Interestelar"
+             data-bs-description="Exploración espacial, amor y relatividad: una odisea visual que cuestiona nuestro lugar en el cosmos."
+             data-bs-img="https://th.bing.com/th/id/R.b4f8d3eff338581f53a6545a21353222?rik=TAdPVO34oVR4QQ&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.b4f8d3eff338581f53a6545a21353222?rik=TAdPVO34oVR4QQ&pid=ImgRaw&r=0" alt="Interstellar poster">
+          <div class="card-body"><h5 class="card-title">Interestelar</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Matrix"
+             data-bs-description="Realidad simulada, acción filosófica y escenas icónicas: la pregunta sobre qué es real nunca fue tan cinematográfica."
+             data-bs-img="https://www.xtrafondos.com/wallpapers/the-matrix-resurrections-9213.jpg">
+          <img src="https://www.xtrafondos.com/wallpapers/the-matrix-resurrections-9213.jpg" alt="Matrix poster">
+          <div class="card-body"><h5 class="card-title">Matrix</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Blade Runner 2049"
+             data-bs-description="Belleza visual y preguntas sobre identidad en un futuro donde lo humano y lo artificial se confunden."
+             data-bs-img="https://images7.alphacoders.com/887/thumb-1920-887325.jpg">
+          <img src="https://images7.alphacoders.com/887/thumb-1920-887325.jpg" alt="Blade Runner 2049 poster">
+          <div class="card-body"><h5 class="card-title">Blade Runner 2049</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Star Wars: Una Nueva Esperanza"
+             data-bs-description="La aventura espacial que dio inicio a una saga legendaria: héroes, villanos y la Fuerza."
+             data-bs-img="https://th.bing.com/th/id/R.36663c17e4ba7546aa30960a11bf07b0?rik=JMqRbzM%2bBN2kxg&riu=http%3a%2f%2fwww.lafosadelrancor.com%2fwp-content%2fuploads%2f2019%2f09%2fportada_star-wars-una-nueva-esperanza-hc_howard-chaykin_201907111454-648x1024.jpg&ehk=HDSIPVguYFHorPkc2twul9ODI%2fATia0BVJwm%2b%2fUdBNQ%3d&risl=&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.36663c17e4ba7546aa30960a11bf07b0?rik=JMqRbzM%2bBN2kxg&riu=http%3a%2f%2fwww.lafosadelrancor.com%2fwp-content%2fuploads%2f2019%2f09%2fportada_star-wars-una-nueva-esperanza-hc_howard-chaykin_201907111454-648x1024.jpg&ehk=HDSIPVguYFHorPkc2twul9ODI%2fATia0BVJwm%2b%2fUdBNQ%3d&risl=&pid=ImgRaw&r=0" alt="Star Wars poster">
+          <div class="card-body"><h5 class="card-title">Star Wars</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Inception"
+             data-bs-description="Robos en el mundo de los sueños: acción cerebral, capas de realidad y giro tras giro."
+             data-bs-img="https://wallpapercave.com/wp/fWnWpHj.jpg">
+          <img src="https://wallpapercave.com/wp/fWnWpHj.jpg" alt="Inception poster">
+          <div class="card-body"><h5 class="card-title">Inception</h5></div>
+        </div>
+      </div>
+    </div>
+
+    
+    <h2 id="romance">Romance</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Titanic"
+             data-bs-description="Amor épico a bordo del famoso barco: una mezcla de romance, drama y tragedia histórica."
+             data-bs-img="https://images4.alphacoders.com/617/thumb-1920-617213.jpg">
+          <img src="https://images4.alphacoders.com/617/thumb-1920-617213.jpg" alt="Titanic poster">
+          <div class="card-body"><h5 class="card-title">Titanic</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Diario de una Pasión"
+             data-bs-description="Historia de amor intensa que atraviesa años, recuerdos y obstáculos sociales."
+             data-bs-img="https://is5-ssl.mzstatic.com/image/thumb/Video123/v4/01/fb/62/01fb62d6-675a-39a8-3b04-803938715fbd/Notebook_H_DD_KA_TT_3840x2160_300dpi_MX.lsr/1600x900.jpg">
+          <img src="https://is5-ssl.mzstatic.com/image/thumb/Video123/v4/01/fb/62/01fb62d6-675a-39a8-3b04-803938715fbd/Notebook_H_DD_KA_TT_3840x2160_300dpi_MX.lsr/1600x900.jpg" alt="The Notebook poster">
+          <div class="card-body"><h5 class="card-title">Diario de una Pasión</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Bajo la misma estrella"
+             data-bs-description="Dos jóvenes con enfermedades graves encuentran amor y sentido en medio de la adversidad."
+             data-bs-img="https://prod-ripcut-delivery.disney-plus.net/v1/variant/disney/AB5326F83F8E2516F0B7F6AD69AD41669A0A94F2AAC7EB59590AE0CED46AFA60/scale?width=1200&aspectRatio=1.78&format=jpeg">
+          <img src="https://prod-ripcut-delivery.disney-plus.net/v1/variant/disney/AB5326F83F8E2516F0B7F6AD69AD41669A0A94F2AAC7EB59590AE0CED46AFA60/scale?width=1200&aspectRatio=1.78&format=jpeg" alt="The Fault in Our Stars poster">
+          <div class="card-body"><h5 class="card-title">Bajo la misma estrella</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Orgullo y prejuicio"
+             data-bs-description="Clásica historia de amor, malentendidos y crecimiento personal en la Inglaterra del siglo XIX."
+             data-bs-img="https://wallpapers.com/images/featured/orgullo-y-prejuicio-agkj69o56nhuve4a.jpg">
+          <img src="https://wallpapers.com/images/featured/orgullo-y-prejuicio-agkj69o56nhuve4a.jpg" alt="Pride and Prejudice poster">
+          <div class="card-body"><h5 class="card-title">Orgullo y prejuicio</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="La La Land"
+             data-bs-description="Musical moderno sobre amor, arte y sacrificios en Los Ángeles; visual y emocionalmente brillante."
+             data-bs-img="https://th.bing.com/th/id/R.1714d857786fa8cd21649adf8728c6b2?rik=14tQs36p67s6vg&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.1714d857786fa8cd21649adf8728c6b2?rik=14tQs36p67s6vg&pid=ImgRaw&r=0" alt="La La Land poster">
+          <div class="card-body"><h5 class="card-title">La La Land</h5></div>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="animacion">Animación</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Toy Story"
+             data-bs-description="Juguetes que cobran vida: amistad y aventuras con humor y emoción para todas las edades."
+             data-bs-img="https://fondosmil.co/fondo/32290.jpg">
+          <img src="https://fondosmil.co/fondo/32290.jpg" alt="Toy Story poster">
+          <div class="card-body"><h5 class="card-title">Toy Story</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Shrek"
+             data-bs-description="Un ogro con corazón se embarca en una aventura que subierte los cuentos tradicionales con humor."
+             data-bs-img="https://tse3.mm.bing.net/th/id/OIP.uCkksv5jLfLIWTmq5jMQkQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.uCkksv5jLfLIWTmq5jMQkQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Shrek poster">
+          <div class="card-body"><h5 class="card-title">Shrek</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Buscando a Nemo"
+             data-bs-description="Aventura submarina sobre familia, coraje y amistad, con personajes inolvidables."
+             data-bs-img="https://tse1.mm.bing.net/th/id/OIP.icEtVpENlu_zxDLRMEM1BgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.icEtVpENlu_zxDLRMEM1BgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Finding Nemo poster">
+          <div class="card-body"><h5 class="card-title">Buscando a Nemo</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Frozen"
+             data-bs-description="Una historia sobre hermanas, valentía y el poder del amor verdadero, repleta de canciones pegadizas."
+             data-bs-img="https://tse2.mm.bing.net/th/id/OIP.lIBOeK65hs-CSvvcKXlflQHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.lIBOeK65hs-CSvvcKXlflQHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Frozen poster">
+          <div class="card-body"><h5 class="card-title">Frozen</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Coco"
+             data-bs-description="Celebración de la memoria y la familia en una colorida aventura ambientada en el Día de Muertos."
+             data-bs-img="https://th.bing.com/th/id/R.81422383447a49c8ff5b4ae4c45b1556?rik=%2fUPyienaItyUGA&pid=ImgRaw&r=0">
+          <img src="https://th.bing.com/th/id/R.81422383447a49c8ff5b4ae4c45b1556?rik=%2fUPyienaItyUGA&pid=ImgRaw&r=0" alt="Coco poster">
+          <div class="card-body"><h5 class="card-title">Coco</h5></div>
+        </div>
+      </div>
+    </div>
+
+  
+    <h2 id="aventura">Aventura</h2>
+    <div class="row genre-row g-3">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Indiana Jones: En busca del arca perdida"
+             data-bs-description="Arqueología y acción clásica en una aventura internacional llena de peligros y humor."
+             data-bs-img="https://i.pinimg.com/originals/64/5c/8f/645c8f5f67909bc1450fdd303d074511.jpg">
+          <img src="https://i.pinimg.com/originals/64/5c/8f/645c8f5f67909bc1450fdd303d074511.jpg" alt="Indiana Jones poster">
+          <div class="card-body"><h5 class="card-title">Indiana Jones</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Jurassic Park"
+             data-bs-description="Parque temático con dinosaurios vivos: maravilla científica que se convierte en pesadilla."
+             data-bs-img="https://tse2.mm.bing.net/th/id/OIP.fDUV5N938xdUXYDtftcNBwHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.fDUV5N938xdUXYDtftcNBwHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Jurassic Park poster">
+          <div class="card-body"><h5 class="card-title">Jurassic Park</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Piratas del Caribe: La maldición del Perla Negra"
+             data-bs-description="Aventuras de piratas, maldiciones y humor en alta mar con personajes carismáticos."
+             data-bs-img="https://image.tmdb.org/t/p/original/dVgSnlKIfZ5Op9CvxoSzbFkYzb5.jpg">
+          <img src="https://image.tmdb.org/t/p/original/dVgSnlKIfZ5Op9CvxoSzbFkYzb5.jpg" alt="Pirates of the Caribbean poster">
+          <div class="card-body"><h5 class="card-title">Piratas del Caribe</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="Avatar"
+             data-bs-description="Viaje a Pandora: maravillas naturales, conflicto cultural y espectáculo visual en 3D."
+             data-bs-img="https://static1.moviewebimages.com/wordpress/wp-content/uploads/tv/t1DTeO1tKxixvBZW6qodFhSsXPBa06.jpg">
+          <img src="https://static1.moviewebimages.com/wordpress/wp-content/uploads/tv/t1DTeO1tKxixvBZW6qodFhSsXPBa06.jpg" alt="Avatar poster">
+          <div class="card-body"><h5 class="card-title">Avatar</h5></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"
+             data-bs-title="King Kong"
+             data-bs-description="El mítico gorila gigante enfrentando el mundo humano: aventura épica y emocional."
+             data-bs-img="https://www.wallpaperuse.com/wallp/74-741678_m.jpg">
+          <img src="https://www.wallpaperuse.com/wallp/74-741678_m.jpg" alt="King Kong poster">
+          <div class="card-body"><h5 class="card-title">King Kong</h5></div>
+        </div>
+      </div>
+    </div>
+
+   
+   
+
+  </div> 
+  <div class="modal fade" id="movieModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="movieModalLabel">Título</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body d-flex flex-column flex-md-row gap-3">
+          <img id="movieImg" src="" alt="Portada" class="img-fluid rounded" style="max-width:320px;">
+          <div>
+            <p id="movieDesc" class="lead mb-0"></p>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p class="mb-0">🎥 JADY Catálogo con 8 géneros y 40 películas — hecho con Bootstrap xD</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    const movieModal = document.getElementById('movieModal');
+    movieModal.addEventListener('show.bs.modal', event => {
+      const trigger = event.relatedTarget; 
+      if (!trigger) return;
+      const title = trigger.getAttribute('data-bs-title') || 'Sin título';
+      const desc  = trigger.getAttribute('data-bs-description') || 'Sin descripción';
+      const img   = trigger.getAttribute('data-bs-img') || '';
+
+      movieModal.querySelector('#movieModalLabel').textContent = title;
+      movieModal.querySelector('#movieDesc').textContent = desc;
+      movieModal.querySelector('#movieImg').src = img;
+      movieModal.querySelector('#movieImg').alt = title + " - portada";
+    });
+  </script>
+</body>
+</html>
